@@ -1,10 +1,10 @@
 "use client";
-
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import { ArrowUpRight, Instagram, Menu, X, Music2 } from "lucide-react";
+import { ArrowDown, ArrowUp, ArrowUpRight, Instagram, Menu, X, Music2 } from "lucide-react";
 import { useState } from "react";
 import BackgroundMusic from "./BackgroundMusic";
+
 
 const RealDombra = dynamic(() => import("./RealDombra"), {
   ssr: false,
@@ -22,22 +22,22 @@ export default function AminaExperience() {
     <main>
       <BackgroundMusic />
       <header className="header">
-        <a href="#home" className="logo"><span className="logo-mark">✳</span> AMINA</a>
+        <a href="#home" className="logo"><span className="logo-mark">✦</span> AMINA</a>
         <nav className={menu ? "nav nav-open" : "nav"}>
           <a href="#about" onClick={() => setMenu(false)}>About</a>
           <a href="#instruments" onClick={() => setMenu(false)}>Instruments</a>
           <a href="#gallery" onClick={() => setMenu(false)}>Gallery</a>
           <a href="#contact" onClick={() => setMenu(false)}>Contact</a>
         </nav>
-        <a className="listen" href="#instruments"><Music2 size={15} /> <span>Discover</span> ↗</a>
+        <a className="listen" href="#instruments"><Music2 size={15} /> <span>Discover</span> <ArrowUpRight size={14} /></a>
         <button className="mobile-menu" onClick={() => setMenu(!menu)} aria-label="Toggle menu">
           {menu ? <X /> : <Menu />}
         </button>
       </header>
 
       <section className="hero" id="home">
-        <div className="ornament ornament-left">✺</div>
-        <div className="ornament ornament-right">✺</div>
+        <div className="ornament ornament-left">✦</div>
+        <div className="ornament ornament-right">✦</div>
         <div className="hero-grain" />
         <div className="hero-copy">
           <div className="eyebrow"><span /> TRADITION · MUSIC · INSPIRATION</div>
@@ -109,7 +109,7 @@ export default function AminaExperience() {
       </section>
 
       <section className="contact-section" id="contact">
-        <div className="contact-ornament">✳</div>
+        <div className="contact-ornament">✦</div>
         <div className="section-label">04 / KEEP IN TOUCH</div>
         <h2>Every melody<br />has a <i>story.</i></h2>
         <p>И моя история продолжается.</p>
@@ -117,9 +117,9 @@ export default function AminaExperience() {
       </section>
 
       <footer>
-        <a className="logo" href="#home">✳ AMINA</a>
+        <a className="logo" href="#home">✦ AMINA</a>
         <span>TRADITION · MUSIC · INSPIRATION</span>
-        <a href="#home">BACK TO TOP ↑</a>
+        <a href="#home">BACK TO TOP </a>
       </footer>
     </main>
   );

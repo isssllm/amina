@@ -1,5 +1,5 @@
 "use client";
-
+import { MoveHorizontal } from "lucide-react";
 import { Canvas, useFrame, useLoader } from "@react-three/fiber";
 import { ContactShadows, Environment, Float, Html, Lightformer } from "@react-three/drei";
 import {
@@ -229,7 +229,9 @@ export default function RealDombra() {
           </Suspense>
         </ModelErrorBoundary>
       </Canvas>
-      <div className="drag-hint">DRAG TO ROTATE <span>↔</span></div>
+      <div className="drag-hint" style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+        DRAG TO ROTATE <MoveHorizontal size={13} />
+      </div>
     </div>
   );
-}
+} 
